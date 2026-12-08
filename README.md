@@ -17,3 +17,6 @@
 - [Exproware](https://github.com/nocheatoriginal/exproware)
 - [senarai](https://github.com/nocheatoriginal/senarai)
 - [Spotlight Plus](https://github.com/nocheatoriginal/spotlightplus)
+- [Kagami](https://github.com/nocheatoriginal/kagami)
+- [Racing Game](https://nocheatoriginal.github.io/race)
+- [Murrgames](https://murrgames.de)
